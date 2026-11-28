@@ -1,9 +1,30 @@
 Copyright (c) 2026 Frenchtoast / frenchtoast5510. All Rights Reserved.
 
-Permission is granted to view this source code on GitHub and run the hosted
-web application for personal, non-commercial use.
+1. PERMITTED USE
+Permission is granted solely to view this source code on GitHub and run the
+official hosted web application for personal, non-commercial use.
 
+2. PROHIBITED ACTIONS
 Without prior written permission from the copyright holder, you may NOT:
-1. Copy, modify, fork for redistribution, or publish derivative works of this software.
-2. Sell, monetize, or use this software or its assets for any commercial purpose.
-3. Claim authorship or remove copyright and attribution notices.
+- Copy, clone, mirror, redistribute, or publish exact or substantially similar
+  copies of this software or simulation.
+- Modify, adapt, reverse-engineer, or create derivative works from this code,
+  assets, or simulation design.
+- Reuse any portion of this code or its assets in your own projects, websites,
+  or applications.
+- Sell, license, monetize, or use this software or any derivative for any
+  commercial purpose.
+- Distribute modified or repackaged versions of this software, including any
+  version containing malware, trackers, or unauthorized code.
+- Claim authorship or remove copyright, branding, and attribution notices.
+
+3. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE HELD LIABLE FOR ANY CLAIM, DAMAGES,
+SECURITY INCIDENT, MALWARE, DATA LOSS, OR OTHER LIABILITY ARISING FROM THE USE,
+UNAUTHORIZED COPYING, MODIFICATION, OR REDISTRIBUTION OF THIS SOFTWARE BY
+THIRD PARTIES. ANY UNAUTHORIZED COPY OR MODIFIED VERSION IS SOLELY THE
+RESPONSIBILITY OF THE PARTY THAT CREATED OR DISTRIBUTED IT.
