@@ -32,4 +32,4 @@ npm run dev
 
 ## Copyright
 
-Copyright (c) Eli (Frenchtoast / frenchtoast5510). All Rights Reserved.
+Copyright (c) Frenchtoast / frenchtoast5510. All Rights Reserved.
