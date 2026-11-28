@@ -1,0 +1,6 @@
+{
+  "name": "PWR-1000 Reactor Control Room",
+  "description": "Deterministic Pressurized Water Reactor (PWR) control room simulation featuring coupled primary-secondary thermal hydraulics, neutron kinetics, annunciator alarms, and automatic protection interlocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
