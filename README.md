@@ -8,7 +8,7 @@ A browser-based Pressurized Water Reactor (PWR) control room simulation built wi
 
 Toasts Web Reactor puts you at the operator console of **Unit TWR-1**, a simulated Pressurized Water Reactor. The physics, thermal hydraulics, control systems, fault behaviors, and sound engine run locally in the browser with no external APIs or backend servers required.
 
-## What Is New in v1.3.0
+## What Is New in v1.3.1
 
 * **Ambient Machinery Hum Mute Toggle:** Mute continuous background machinery sounds (reactor core hum, pump motor hum, turbine whine, and valve hiss) while keeping alarms, clicks, and chimes active.
 * **Instant Nominal Reset:** Use the `RESET TO NOMINAL` button inside Utilities and Endings to reset faults, trips, and telemetry straight back to nominal operation without changing modes or opening the splash screen.
