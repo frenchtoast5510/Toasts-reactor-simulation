@@ -6,7 +6,7 @@ A browser-based Pressurized Water Reactor (PWR) control room simulation built wi
 
 ## Overview
 
-Toasts Web Reactor puts you at the main operator console of **Unit TWR-1**, a simulated 1000 MWe Pressurized Water Reactor. The simulation runs a real-time deterministic thermal-hydraulic and neutron kinetics loop entirely in the browser—no external servers or API keys required.
+Toasts Web Reactor puts you at the main operator console of **Unit TWR-1**, a simulated 1000 MWe Pressurized Water Reactor. The simulation runs a real-time deterministic thermal-hydraulic and neutron kinetics loop entirely in the browser no external servers or API keys required.
 
 ## Features
 
