@@ -13,7 +13,7 @@ Unit TWR-1 detects the active display environment automatically on load, resize,
 - **PC (1280px - 1920px fine pointer):** Full 3-column desktop control room console with live annunciator bar and keyboard shortcuts (`Space` Pause/Resume, `[` / `]` rod trim, `M` Master ACK).
 - **TV (> 1920px or 10-foot display ratios):** Scaled typography, larger gauge readouts and alarm banners for distance viewing, high-contrast focus indicators, and directional arrow-key navigation.
 
-## Features (v1.3.0)
+## Features (v1.3.1)
 
 - **Deterministic PWR Thermal-Hydraulics:** 60 FPS coupled primary-secondary physics with neutron kinetics, delayed precursors, Xenon-135 poisoning, negative moderator temperature feedback, pump and turbine coast-down inertia, and full Meltdown and Containment Blowout accident sequences.
 - **Configurable Reactor Parameters & Limits:** Customize Thermal Power (0% to 500%), Core Outlet Temp (30C to 800C), and Primary Pressure (0 to 300 bar) inside Utilities, dynamically scaling gauge ranges, green Goldilocks zones, warnings, and armed SCRAM thresholds while keeping nominal TWR-1 rated electrical output capped at 1.00 GW (1000 MWe).
