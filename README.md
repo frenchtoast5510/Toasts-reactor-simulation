@@ -1,35 +1,60 @@
 # Toasts Web Reactor (TWR-1)
 
-**Toasts Web Reactor (Unit TWR-1)** is a deterministic browser-based Pressurized Water Reactor (PWR) control room simulation built with React, TypeScript, Tailwind CSS, and synthesized Web Audio acoustics.
+A browser-based Pressurized Water Reactor (PWR) control room simulation built with React, TypeScript, Tailwind CSS, and Vite.
 
-**Live Simulation:** [https://frenchtoast5510.github.io/Toasts-reactor-simulation/](https://frenchtoast5510.github.io/Toasts-reactor-simulation/)
+* **Live Demo:** https://frenchtoast5510.github.io/Toasts-reactor-simulation/
+* **Discord Community:** https://discord.gg/rgmCdxSfmd
 
-## Automatic Responsive Layouts
+## Overview
 
-Unit TWR-1 detects the active display environment automatically on load, resize, and orientation change using viewport dimensions, aspect ratio, pointer precision, and touch capabilities, and can be manually overridden anytime under **Utilities -> Layout Profile** (`AUTO`, `MOBILE`, `TABLET`, `PC`, `TV`):
+Toasts Web Reactor puts you at the operator console of **Unit TWR-1**, a simulated Pressurized Water Reactor. The physics, thermal hydraulics, control systems, fault behaviors, career progression, and sound engine run locally in the browser with no external APIs or backend servers required.
 
-- **Mobile (< 768px):** Single-column layout with zero horizontal overflow, compact top readout bar (Thermal Power, Core Outlet Temp, Primary Pressure, Electrical Output, Master ACK, SCRAM), a 4-tab bottom navigation bar (`Controls`, `Core and Gauges`, `Schematic and Trend`, `Safeties and Faults`), and 44px+ touch targets across sliders, switches, and repair modals.
-- **Tablet (768px - 1279px or touch tablet screens):** 2-column grid pairing operator controls with live core gauges and quick-switch panels for Schematic/Trend and Safeties/Faults with 44px+ touch controls.
-- **PC (1280px - 1920px fine pointer):** Full 3-column desktop control room console with live annunciator bar and keyboard shortcuts (`Space` Pause/Resume, `[` / `]` rod trim, `M` Master ACK).
-- **TV (> 1920px or 10-foot display ratios):** Scaled typography, larger gauge readouts and alarm banners for distance viewing, high-contrast focus indicators, and directional arrow-key navigation.
+## What Is New in v1.3.2
 
-## Features (v1.3.1)
+* **Campaign and Career Mode:** Unlocked Campaign Mode with 10 shifts and contracts featuring timed goals, MOE power targets, random plant faults, failure and accident credit penalties, persistent browser save cache, and a secret passkey option.
+* **Stacking Reactor Upgrades:** Added 10 multi-tier upgrades that persist across shifts and raise reactor caps and performance, including Thermal Power Cap Boost, Core Temp Safety Ceiling, Primary Pressure Rating, Turbine Output Boost, Control Rod Drive Speed, Coolant Pump Efficiency, Pressure Relief Response, MOE Precision Tuner, Fuel Burnup Optimizer, and Fault Dampener.
+* **Arcade vs. Campaign Separation:** Separated Arcade sandbox tools (Auto-Pilot, manual fault triggers, endings menu, and custom parameter overrides) from Campaign Mode so career contracts rely on manual operation and earned upgrades.
+* **MOE (Margin of Error) Power Guidelines:** Added active target MW bands with live in-band and out-of-band tracking and event logging.
+* **Core Fuel Burnup and Accessible Refueling:** Added core fuel depletion over time with prominent Refuel Core controls, streamlined shutdown/cooling requirements, and a one-click Prep for Refuel helper.
+* **Mobile Tab Label Fix:** Renamed `Safeties` to `Safeguards` on the mobile bottom navigation bar.
 
-- **Deterministic PWR Thermal-Hydraulics:** 60 FPS coupled primary-secondary physics with neutron kinetics, delayed precursors, Xenon-135 poisoning, negative moderator temperature feedback, pump and turbine coast-down inertia, and full Meltdown and Containment Blowout accident sequences.
-- **Configurable Reactor Parameters & Limits:** Customize Thermal Power (0% to 500%), Core Outlet Temp (30C to 800C), and Primary Pressure (0 to 300 bar) inside Utilities, dynamically scaling gauge ranges, green Goldilocks zones, warnings, and armed SCRAM thresholds while keeping nominal TWR-1 rated electrical output capped at 1.00 GW (1000 MWe).
-- **Instant Nominal Reset:** One-click `RESET TO NOMINAL` action in Utilities and ending overlays restores clean 100% stabilized operation inside the active safe band.
-- **Interactive Fault Repair Minigames:** Click any active plant fault (`FIX`) to resolve mechanical calibration alignments, sequential electrical breaker restorations, or steam generator loop valve isolations, with walkthrough help and an Arcade Auto-Fix option.
-- **Precision Operator Controls:** 25% track notches (`0%`, `25%`, `50%`, `75%`, `100%`) across Control Rod Bank, Primary Coolant Pump, Turbine Governor, and Grid Demand sliders, plus renamed `Pressure Relief` (`OFF / AUTO / OPEN`) pressurizer controls.
-- **Synthesized Web Audio & Ambient Hum Mute:** Layered core/pump/turbine acoustics, switchgear thuds, klaxons, and a dedicated `MUTE AMBIENT HUM` toggle that silences continuous machinery hum while keeping alarms and chimes active.
-- **Guided 6-Step Cold Startup Tutorial:** Clear single-action steps with a continuous 1.0-second target hold timer, completion chime, and reliable auto-advance.
+## Roadmap: What Is Coming in v1.3.3
 
-## Local Setup
+* **New Sound Effects:** Expanded control room audio feedback, mechanical interactions, and alert cues.
+* **Overall Visual UI Enhancement:** Cleaner panel styling, sharper telemetry readouts, and improved visual polish across all layouts.
+* **Community Suggestions and Bug Fixes:** Ongoing improvements and fixes sourced directly from the Discord server (https://discord.gg/rgmCdxSfmd) and GitHub Issues.
+
+## Core Features
+
+* Coupled primary and secondary coolant loops, control rod reactivity, Xenon-135 poisoning, and negative moderator temperature feedback.
+* Automatic device detection and adaptive layouts for **Mobile**, **Tablet**, **PC**, and **TV**, plus a manual layout override in Utilities.
+* Interactive fault repair minigames with step-by-step walkthrough help and an Arcade Auto-Fix option.
+* Guided **Tutorial** mode starting from a dead reactor with 1-second auto-advancing steps.
+* Guarded safety interlocks, bypass switches, ambient machinery hum mute toggle, and a polyphonic Web Audio engine.
+
+## Running Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/frenchtoast5510/Toasts-reactor-simulation.git
+cd Toasts-reactor-simulation
+```
+
+2. Install dependencies:
 
 ```bash
 npm install --legacy-peer-deps
+```
+
+3. Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Copyright
+## License and Ownership
 
-Copyright (c) Frenchtoast / frenchtoast5510. All Rights Reserved.
+**Copyright (c) 2026 Frenchtoast / frenchtoast5510. All Rights Reserved.**
+
+You may view this source code on GitHub and play the official hosted simulation for personal, non-commercial use. You may **not** copy, reuse, modify, redistribute, sell, or bundle malware or unauthorized changes with this code or simulation without explicit written permission. See LICENSE for full terms, warranty disclaimers, and liability limitations.
